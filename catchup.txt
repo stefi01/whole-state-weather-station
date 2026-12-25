@@ -6,7 +6,7 @@ A 4.3 inch weather station for the Freenove FNK0115B. Screen is 480x272. Drawing
 Folder
 Folder: C:\Users\birdi\OneDrive\Desktop\screen projects\ct-weather-desk-43
 GitHub: https://github.com/stefi01/whole-state-weather-station
-The upload puts the sketch, manual, README, libraries, examples, bins, and flash addresses in that repo.
+The sketch, manual, README, libraries, examples, bins, and flash addresses are on that repo.
 
 Default place
 Hartford, Connecticut. Any US state can be chosen. A city search sets the state from that city.
