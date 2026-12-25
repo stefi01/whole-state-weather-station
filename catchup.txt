@@ -57,7 +57,7 @@ The app bin beside the sketch is sketch/ct_weather/ct_weather.ino.esp32s3.bin an
 Other files
 Manual: manual/Statewide-Weather-Station-Manual.pdf
 The manual title is Statewide Weather Station. It does not use the sketch file name as the product name.
-The manual has 35 pages. It covers Wi-Fi, place, the weather screen, hours, week, rain, alerts, the map, settings, update, every sky page, tides, lightning, air, planes, and the trouble page.
+The manual has 4 pages, set in two columns for printing. It covers Wi-Fi, place, the weather screen, hours, week, rain, alerts, the map, settings, update, every sky page, tides, lightning, air, planes, and the trouble page.
 Listing: listing/etsy-listing.txt
 Pictures: pictures/. These are drawings of the screens. The storm drawings show the STORM buttons on the satellite picture. They do not show a radar overlay.
 Libraries and examples: libraries/GFX_Library_for_Arduino and libraries/TJpg_Decoder. The .git folder was not copied.
