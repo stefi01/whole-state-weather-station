@@ -1,0 +1,68 @@
+Statewide Weather Station — catchup
+
+What this station is
+A 4.3 inch weather station for the Freenove FNK0115B. Screen is 480x272. Drawing stays 800x480 and is scaled onto the screen. Touch is XPT2046. The sketch is sketch/ct_weather/ct_weather.ino. Prefs name is ctwx43.
+
+Folder
+Folder: C:\Users\birdi\OneDrive\Desktop\screen projects\ct-weather-desk-43
+GitHub: https://github.com/stefi01/whole-state-weather-station
+The upload puts the sketch, manual, README, libraries, examples, bins, and flash addresses in that repo.
+
+Default place
+Hartford, Connecticut. Any US state can be chosen. A city search sets the state from that city.
+
+Main map views
+Settings has STATE, THIS TOWN, AMERICA, and MAP NAME.
+Default main map is the whole state. viewState starts true. viewUsa starts false.
+Plus and minus zoom. State zoom starts at 0. Town zoom starts at 2. Both zooms run from -1 to 5.
+America uses the state zoom. Town zoom is separate.
+MAP NAME opens the keyboard. The typed name is saved in locName and drawn beside the pink place dot. If locName is empty, the city name is used.
+
+Settings buttons
+STATE, THIS TOWN, AMERICA, MAP NAME, F, C, DIM, MID, BRIGHT, TIDES ON or TIDES OFF, CHANGE STATE, CHANGE TOWN, UPDATE, FACTORY RESET.
+
+Wi-Fi
+Tap SCAN, tap the network, tap PASS, type the password, tap SAVE. SAVE restarts when a network name is saved.
+On the Wi-Fi page the typed line is cleared before it is drawn again. DEL removes the last letter. SPACE adds a space.
+
+Sun page
+The weather download fills sunrise and sunset from the daily forecast for the saved city. Those printed times are the first sunrise and sunset in that daily list. The sun page uses the printed times. The sun mark stays on the arch from rise until the printed set time. At the set minute the mark is hidden. Sun radius is 9.
+
+Hex maps
+Folder: sketch/ct_weather/maps/
+One hex file per state, plus dc.h and usa.h.
+map_pack.h lists every stored map. make_maps.py rebuilds the hex files.
+Towns are in sketch/ct_weather/towns.h.
+
+Pinout used
+Screen 480x272, drawing 800x480.
+GFX_BL 2, DE 40, VSYNC 41, HSYNC 39, PCLK 42.
+Touch SCK 12, MISO 13, MOSI 11, CS 38, IRQ 18.
+Screen clock 9000000. Bounce buffer 272 * 20.
+
+Compile
+Arduino IDE 1.8.18 compiled the sketch for ESP32S3 Dev Module, OPI PSRAM, 16MB flash, QIO, USB CDC on boot, partition 16M Flash (3MB APP/9.9MB FATFS).
+Sketch uses 2234554 bytes, 71 percent of program storage. Global variables use 92556 bytes, 28 percent.
+The sketch was not flashed.
+
+Bin files
+Folder: bin files/
+0x0 ct_weather.ino.bootloader.bin
+0x8000 ct_weather.ino.partitions.bin
+0xe000 boot_app0.bin
+0x10000 ct_weather.ino.bin
+flash addresses.txt is in that folder.
+The app bin beside the sketch is sketch/ct_weather/ct_weather.ino.esp32s3.bin and matches the new compile.
+
+Other files
+Manual: manual/Statewide-Weather-Station-Manual.pdf
+The manual title is Statewide Weather Station. It does not use the sketch file name as the product name.
+Listing: listing/etsy-listing.txt
+Pictures: pictures/. These are drawings of the screens. The storm drawings show the STORM buttons on the satellite picture. They do not show a radar overlay.
+Libraries and examples: libraries/GFX_Library_for_Arduino and libraries/TJpg_Decoder. The .git folder was not copied.
+Sources note: sources.md
+Board settings: ARDUINO-IDE.txt
+
+Open next steps
+- Flash the sketch onto the 4.3 inch board and check the screen, touch, and keyboard.
+- The Etsy listing text is in listing/etsy-listing.txt. The live editor asked for an Etsy sign-in, so the shop page was not changed from here.

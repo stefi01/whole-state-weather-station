@@ -1,0 +1,26 @@
+Arduino IDE settings for the Freenove FNK0115B, 4.3 inch, 480x272.
+These match the working 4.3 inch weather desks.
+
+Board: ESP32S3 Dev Module
+PSRAM: OPI PSRAM
+Flash Size: 16MB (128Mb)
+USB CDC On Boot: Enabled
+Partition Scheme: 16M Flash (3MB APP/9.9MB FATFS)
+Port: the CH340 COM port
+
+Leave PSRAM on OPI. This screen does not start without it.
+Screen clock 9000000. Bounce buffer 272 * 20.
+
+Libraries:
+GFX Library for Arduino
+TJpg_Decoder
+
+Wi-Fi, HTTP, Preferences, and SPI come with the ESP32 board package.
+The XPT2046 touch files stay in the sketch folder.
+
+Sketch folder:
+sketch/ct_weather/ct_weather.ino
+
+The map hex files stay in sketch/ct_weather/maps.
+
+This sketch compiled here for the board settings above. It was not flashed onto a board.

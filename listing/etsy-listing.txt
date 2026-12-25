@@ -1,0 +1,35 @@
+Title
+Statewide Weather Station, 4.3 inch touch screen, state map, radar, weather
+
+Description
+A 4.3 inch touch screen for the weather where you live, and for the map of that state.
+
+It starts on Hartford, Connecticut. You can pick any US state and a city in that state. The clock, sunrise, sunset, alerts, and weather follow that city.
+
+Join Wi-Fi like this: tap SCAN, tap your network, tap PASS, type the password, then tap SAVE. Use a 2.4 GHz network and USB-C power.
+
+MAP shows the whole state, just that town, or America. SAT is the overhead picture. STORM adds radar. You can watch the radar move, or leave it on the newest picture.
+
+WX shows wind, temperature, humidity, rain, sunrise, and sunset. SKY opens the sun path, moon, clock, night sky, quakes, planes, and the space station.
+
+The pictures are drawings of the screens.
+
+Tags
+weather station, state map, weather radar, 4.3 inch, touchscreen, sunrise, storm radar
+
+Photos
+pictures/01-state-storm.png
+pictures/02-town-storm.png
+pictures/03-state-satellite.png
+pictures/04-weather-home.png
+pictures/05-sun-tracking.png
+pictures/06-settings.png
+pictures/16-wifi-password.png
+pictures/17-wifi-scan.png
+pictures/18-more.png
+pictures/19-sky.png
+pictures/20-moon.png
+pictures/21-clock.png
+pictures/22-hours.png
+pictures/12-town-map-name.png
+pictures/13-america-satellite.png

@@ -1,0 +1,116 @@
+#pragma once
+#include <stdint.h>
+#include <strings.h>
+#include "ak.h"
+#include "al.h"
+#include "ar.h"
+#include "az.h"
+#include "ca.h"
+#include "co.h"
+#include "ct.h"
+#include "dc.h"
+#include "de.h"
+#include "fl.h"
+#include "ga.h"
+#include "hi.h"
+#include "ia.h"
+#include "id.h"
+#include "il.h"
+#include "in.h"
+#include "ks.h"
+#include "ky.h"
+#include "la.h"
+#include "ma.h"
+#include "md.h"
+#include "me.h"
+#include "mi.h"
+#include "mn.h"
+#include "mo.h"
+#include "ms.h"
+#include "mt.h"
+#include "nc.h"
+#include "nd.h"
+#include "ne.h"
+#include "nh.h"
+#include "nj.h"
+#include "nm.h"
+#include "nv.h"
+#include "ny.h"
+#include "oh.h"
+#include "ok.h"
+#include "or.h"
+#include "pa.h"
+#include "ri.h"
+#include "sc.h"
+#include "sd.h"
+#include "tn.h"
+#include "tx.h"
+#include "usa.h"
+#include "ut.h"
+#include "va.h"
+#include "vt.h"
+#include "wa.h"
+#include "wi.h"
+#include "wv.h"
+#include "wy.h"
+struct MapSlot { const char *abbr; float south, west, north, east; const uint8_t *jpg; unsigned len; };
+static const MapSlot STORED_MAPS[] = {
+  {"AK", MAP_AK_SOUTH, MAP_AK_WEST, MAP_AK_NORTH, MAP_AK_EAST, MAP_AK_JPG, MAP_AK_LEN},
+  {"AL", MAP_AL_SOUTH, MAP_AL_WEST, MAP_AL_NORTH, MAP_AL_EAST, MAP_AL_JPG, MAP_AL_LEN},
+  {"AR", MAP_AR_SOUTH, MAP_AR_WEST, MAP_AR_NORTH, MAP_AR_EAST, MAP_AR_JPG, MAP_AR_LEN},
+  {"AZ", MAP_AZ_SOUTH, MAP_AZ_WEST, MAP_AZ_NORTH, MAP_AZ_EAST, MAP_AZ_JPG, MAP_AZ_LEN},
+  {"CA", MAP_CA_SOUTH, MAP_CA_WEST, MAP_CA_NORTH, MAP_CA_EAST, MAP_CA_JPG, MAP_CA_LEN},
+  {"CO", MAP_CO_SOUTH, MAP_CO_WEST, MAP_CO_NORTH, MAP_CO_EAST, MAP_CO_JPG, MAP_CO_LEN},
+  {"CT", MAP_CT_SOUTH, MAP_CT_WEST, MAP_CT_NORTH, MAP_CT_EAST, MAP_CT_JPG, MAP_CT_LEN},
+  {"DC", MAP_DC_SOUTH, MAP_DC_WEST, MAP_DC_NORTH, MAP_DC_EAST, MAP_DC_JPG, MAP_DC_LEN},
+  {"DE", MAP_DE_SOUTH, MAP_DE_WEST, MAP_DE_NORTH, MAP_DE_EAST, MAP_DE_JPG, MAP_DE_LEN},
+  {"FL", MAP_FL_SOUTH, MAP_FL_WEST, MAP_FL_NORTH, MAP_FL_EAST, MAP_FL_JPG, MAP_FL_LEN},
+  {"GA", MAP_GA_SOUTH, MAP_GA_WEST, MAP_GA_NORTH, MAP_GA_EAST, MAP_GA_JPG, MAP_GA_LEN},
+  {"HI", MAP_HI_SOUTH, MAP_HI_WEST, MAP_HI_NORTH, MAP_HI_EAST, MAP_HI_JPG, MAP_HI_LEN},
+  {"IA", MAP_IA_SOUTH, MAP_IA_WEST, MAP_IA_NORTH, MAP_IA_EAST, MAP_IA_JPG, MAP_IA_LEN},
+  {"ID", MAP_ID_SOUTH, MAP_ID_WEST, MAP_ID_NORTH, MAP_ID_EAST, MAP_ID_JPG, MAP_ID_LEN},
+  {"IL", MAP_IL_SOUTH, MAP_IL_WEST, MAP_IL_NORTH, MAP_IL_EAST, MAP_IL_JPG, MAP_IL_LEN},
+  {"IN", MAP_IN_SOUTH, MAP_IN_WEST, MAP_IN_NORTH, MAP_IN_EAST, MAP_IN_JPG, MAP_IN_LEN},
+  {"KS", MAP_KS_SOUTH, MAP_KS_WEST, MAP_KS_NORTH, MAP_KS_EAST, MAP_KS_JPG, MAP_KS_LEN},
+  {"KY", MAP_KY_SOUTH, MAP_KY_WEST, MAP_KY_NORTH, MAP_KY_EAST, MAP_KY_JPG, MAP_KY_LEN},
+  {"LA", MAP_LA_SOUTH, MAP_LA_WEST, MAP_LA_NORTH, MAP_LA_EAST, MAP_LA_JPG, MAP_LA_LEN},
+  {"MA", MAP_MA_SOUTH, MAP_MA_WEST, MAP_MA_NORTH, MAP_MA_EAST, MAP_MA_JPG, MAP_MA_LEN},
+  {"MD", MAP_MD_SOUTH, MAP_MD_WEST, MAP_MD_NORTH, MAP_MD_EAST, MAP_MD_JPG, MAP_MD_LEN},
+  {"ME", MAP_ME_SOUTH, MAP_ME_WEST, MAP_ME_NORTH, MAP_ME_EAST, MAP_ME_JPG, MAP_ME_LEN},
+  {"MI", MAP_MI_SOUTH, MAP_MI_WEST, MAP_MI_NORTH, MAP_MI_EAST, MAP_MI_JPG, MAP_MI_LEN},
+  {"MN", MAP_MN_SOUTH, MAP_MN_WEST, MAP_MN_NORTH, MAP_MN_EAST, MAP_MN_JPG, MAP_MN_LEN},
+  {"MO", MAP_MO_SOUTH, MAP_MO_WEST, MAP_MO_NORTH, MAP_MO_EAST, MAP_MO_JPG, MAP_MO_LEN},
+  {"MS", MAP_MS_SOUTH, MAP_MS_WEST, MAP_MS_NORTH, MAP_MS_EAST, MAP_MS_JPG, MAP_MS_LEN},
+  {"MT", MAP_MT_SOUTH, MAP_MT_WEST, MAP_MT_NORTH, MAP_MT_EAST, MAP_MT_JPG, MAP_MT_LEN},
+  {"NC", MAP_NC_SOUTH, MAP_NC_WEST, MAP_NC_NORTH, MAP_NC_EAST, MAP_NC_JPG, MAP_NC_LEN},
+  {"ND", MAP_ND_SOUTH, MAP_ND_WEST, MAP_ND_NORTH, MAP_ND_EAST, MAP_ND_JPG, MAP_ND_LEN},
+  {"NE", MAP_NE_SOUTH, MAP_NE_WEST, MAP_NE_NORTH, MAP_NE_EAST, MAP_NE_JPG, MAP_NE_LEN},
+  {"NH", MAP_NH_SOUTH, MAP_NH_WEST, MAP_NH_NORTH, MAP_NH_EAST, MAP_NH_JPG, MAP_NH_LEN},
+  {"NJ", MAP_NJ_SOUTH, MAP_NJ_WEST, MAP_NJ_NORTH, MAP_NJ_EAST, MAP_NJ_JPG, MAP_NJ_LEN},
+  {"NM", MAP_NM_SOUTH, MAP_NM_WEST, MAP_NM_NORTH, MAP_NM_EAST, MAP_NM_JPG, MAP_NM_LEN},
+  {"NV", MAP_NV_SOUTH, MAP_NV_WEST, MAP_NV_NORTH, MAP_NV_EAST, MAP_NV_JPG, MAP_NV_LEN},
+  {"NY", MAP_NY_SOUTH, MAP_NY_WEST, MAP_NY_NORTH, MAP_NY_EAST, MAP_NY_JPG, MAP_NY_LEN},
+  {"OH", MAP_OH_SOUTH, MAP_OH_WEST, MAP_OH_NORTH, MAP_OH_EAST, MAP_OH_JPG, MAP_OH_LEN},
+  {"OK", MAP_OK_SOUTH, MAP_OK_WEST, MAP_OK_NORTH, MAP_OK_EAST, MAP_OK_JPG, MAP_OK_LEN},
+  {"OR", MAP_OR_SOUTH, MAP_OR_WEST, MAP_OR_NORTH, MAP_OR_EAST, MAP_OR_JPG, MAP_OR_LEN},
+  {"PA", MAP_PA_SOUTH, MAP_PA_WEST, MAP_PA_NORTH, MAP_PA_EAST, MAP_PA_JPG, MAP_PA_LEN},
+  {"RI", MAP_RI_SOUTH, MAP_RI_WEST, MAP_RI_NORTH, MAP_RI_EAST, MAP_RI_JPG, MAP_RI_LEN},
+  {"SC", MAP_SC_SOUTH, MAP_SC_WEST, MAP_SC_NORTH, MAP_SC_EAST, MAP_SC_JPG, MAP_SC_LEN},
+  {"SD", MAP_SD_SOUTH, MAP_SD_WEST, MAP_SD_NORTH, MAP_SD_EAST, MAP_SD_JPG, MAP_SD_LEN},
+  {"TN", MAP_TN_SOUTH, MAP_TN_WEST, MAP_TN_NORTH, MAP_TN_EAST, MAP_TN_JPG, MAP_TN_LEN},
+  {"TX", MAP_TX_SOUTH, MAP_TX_WEST, MAP_TX_NORTH, MAP_TX_EAST, MAP_TX_JPG, MAP_TX_LEN},
+  {"USA", MAP_USA_SOUTH, MAP_USA_WEST, MAP_USA_NORTH, MAP_USA_EAST, MAP_USA_JPG, MAP_USA_LEN},
+  {"UT", MAP_UT_SOUTH, MAP_UT_WEST, MAP_UT_NORTH, MAP_UT_EAST, MAP_UT_JPG, MAP_UT_LEN},
+  {"VA", MAP_VA_SOUTH, MAP_VA_WEST, MAP_VA_NORTH, MAP_VA_EAST, MAP_VA_JPG, MAP_VA_LEN},
+  {"VT", MAP_VT_SOUTH, MAP_VT_WEST, MAP_VT_NORTH, MAP_VT_EAST, MAP_VT_JPG, MAP_VT_LEN},
+  {"WA", MAP_WA_SOUTH, MAP_WA_WEST, MAP_WA_NORTH, MAP_WA_EAST, MAP_WA_JPG, MAP_WA_LEN},
+  {"WI", MAP_WI_SOUTH, MAP_WI_WEST, MAP_WI_NORTH, MAP_WI_EAST, MAP_WI_JPG, MAP_WI_LEN},
+  {"WV", MAP_WV_SOUTH, MAP_WV_WEST, MAP_WV_NORTH, MAP_WV_EAST, MAP_WV_JPG, MAP_WV_LEN},
+  {"WY", MAP_WY_SOUTH, MAP_WY_WEST, MAP_WY_NORTH, MAP_WY_EAST, MAP_WY_JPG, MAP_WY_LEN},
+};
+static const int NSTORED = (int)(sizeof(STORED_MAPS)/sizeof(STORED_MAPS[0]));
+static const MapSlot *storedBy(const char *abbr) {
+  if (!abbr) return nullptr;
+  for (int i = 0; i < NSTORED; i++) if (!strcasecmp(abbr, STORED_MAPS[i].abbr)) return &STORED_MAPS[i];
+  return nullptr;
+}
